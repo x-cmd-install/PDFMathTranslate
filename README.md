@@ -33,27 +33,27 @@ Total: **7,175** lines of code across **37** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.9.11` (2025-07-11)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-08
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 38,866 · **Forks**: 3,482 · **Open issues**: 888 · **Contributors**: 53
+- **Stars**: 38,913 · **Forks**: 3,487 · **Open issues**: 888 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 154 · **Open PRs**: 44 · **Closed issues**: 758 · **Open issues**: 130 · **Commits**: 4113
+- **Releases**: 24 · **Merged PRs**: 154 · **Open PRs**: 44 · **Closed issues**: 758 · **Open issues**: 130 · **Commits**: 4160
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 9 | 1 | 1 | 0 |
-| 90d | 2026-09-07 | 0 | 1 | 20 | 2 | 7 | 0 |
-| last180d | 2026-06-09 | 0 | 1 | 29 | 2 | 17 | 0 |
-| 360d | 2025-12-11 | 0 | 11 | 44 | 15 | 36 | 0 |
-| last720d | 2024-12-16 | 14 | 118 | 44 | 567 | 123 | 3645 |
+| 30d | 2026-11-08 | 0 | 0 | 3 | 0 | 1 | 600 |
+| last60d | 2026-10-09 | 0 | 0 | 8 | 1 | 1 | 1525 |
+| 90d | 2026-09-09 | 0 | 0 | 19 | 2 | 6 | 2237 |
+| last180d | 2026-06-11 | 0 | 1 | 29 | 2 | 17 | 3013 |
+| 360d | 2025-12-13 | 0 | 11 | 44 | 15 | 36 | 3048 |
+| last720d | 2024-12-18 | 14 | 106 | 44 | 545 | 123 | 3643 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for PDFMathTranslate lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:17:19Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:39:52Z._
