@@ -33,27 +33,27 @@ Total: **7,175** lines of code across **37** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.9.11` (2025-07-11)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 39,023 · **Forks**: 3,499 · **Open issues**: 887 · **Contributors**: 54
+- **Stars**: 39,062 · **Forks**: 3,504 · **Open issues**: 887 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 155 · **Open PRs**: 48 · **Closed issues**: 758 · **Open issues**: 129 · **Commits**: 4288
+- **Releases**: 24 · **Merged PRs**: 155 · **Open PRs**: 47 · **Closed issues**: 758 · **Open issues**: 129 · **Commits**: 4330
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 7 | 0 | 0 | 560 |
-| last60d | 2026-10-15 | 0 | 0 | 11 | 1 | 0 | 1460 |
-| 90d | 2026-09-15 | 0 | 0 | 19 | 2 | 4 | 2149 |
-| last180d | 2026-06-17 | 0 | 1 | 33 | 2 | 15 | 3141 |
-| 360d | 2025-12-19 | 0 | 12 | 48 | 15 | 34 | 3178 |
-| last720d | 2024-12-24 | 14 | 97 | 48 | 518 | 115 | 3675 |
+| 30d | 2026-11-15 | 0 | 0 | 7 | 0 | 0 | 602 |
+| last60d | 2026-10-16 | 0 | 0 | 10 | 1 | 0 | 1502 |
+| 90d | 2026-09-16 | 0 | 0 | 18 | 2 | 4 | 2191 |
+| last180d | 2026-06-18 | 0 | 1 | 32 | 2 | 14 | 3183 |
+| 360d | 2025-12-20 | 0 | 12 | 47 | 15 | 34 | 3220 |
+| last720d | 2024-12-25 | 14 | 96 | 47 | 511 | 115 | 3712 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for PDFMathTranslate lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:04:01Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:33:24Z._
