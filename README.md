@@ -33,27 +33,27 @@ Total: **7,175** lines of code across **37** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.9.11` (2025-07-11)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 39,146 · **Forks**: 3,518 · **Open issues**: 887 · **Contributors**: 54
+- **Stars**: 39,168 · **Forks**: 3,515 · **Open issues**: 887 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 155 · **Open PRs**: 47 · **Closed issues**: 758 · **Open issues**: 129 · **Commits**: 4436
+- **Releases**: 24 · **Merged PRs**: 155 · **Open PRs**: 47 · **Closed issues**: 758 · **Open issues**: 129 · **Commits**: 4460
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 7 | 0 | 0 | 539 |
-| last60d | 2026-10-22 | 0 | 0 | 9 | 1 | 0 | 1351 |
-| 90d | 2026-09-22 | 0 | 0 | 16 | 2 | 1 | 2171 |
-| last180d | 2026-06-24 | 0 | 1 | 31 | 2 | 14 | 3289 |
-| 360d | 2025-12-26 | 0 | 12 | 47 | 13 | 33 | 3326 |
-| last720d | 2024-12-31 | 14 | 92 | 47 | 479 | 113 | 3774 |
+| 30d | 2026-11-22 | 0 | 0 | 7 | 0 | 0 | 563 |
+| last60d | 2026-10-23 | 0 | 0 | 9 | 1 | 0 | 1375 |
+| 90d | 2026-09-23 | 0 | 0 | 15 | 2 | 0 | 2195 |
+| last180d | 2026-06-25 | 0 | 1 | 30 | 2 | 13 | 3313 |
+| 360d | 2025-12-27 | 0 | 12 | 47 | 13 | 33 | 3350 |
+| last720d | 2025-01-01 | 14 | 92 | 47 | 479 | 113 | 3798 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for PDFMathTranslate lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:15:46Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:18:04Z._
