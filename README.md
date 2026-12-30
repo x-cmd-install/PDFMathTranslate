@@ -33,27 +33,27 @@ Total: **7,175** lines of code across **37** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.9.11` (2025-07-11)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 39,323 · **Forks**: 3,530 · **Open issues**: 889 · **Contributors**: 54
+- **Stars**: 39,336 · **Forks**: 3,533 · **Open issues**: 890 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 155 · **Open PRs**: 50 · **Closed issues**: 758 · **Open issues**: 131 · **Commits**: 4642
+- **Releases**: 24 · **Merged PRs**: 155 · **Open PRs**: 52 · **Closed issues**: 758 · **Open issues**: 132 · **Commits**: 4664
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 10 | 0 | 2 | 566 |
-| last60d | 2026-10-30 | 0 | 0 | 11 | 1 | 2 | 1325 |
-| 90d | 2026-09-30 | 0 | 0 | 16 | 1 | 2 | 2245 |
-| last180d | 2026-07-02 | 0 | 1 | 32 | 2 | 14 | 3495 |
-| 360d | 2026-01-03 | 0 | 12 | 50 | 11 | 35 | 3532 |
-| last720d | 2025-01-08 | 14 | 83 | 50 | 439 | 112 | 3950 |
+| 30d | 2026-11-30 | 0 | 0 | 12 | 0 | 3 | 588 |
+| last60d | 2026-10-31 | 0 | 0 | 13 | 0 | 3 | 1347 |
+| 90d | 2026-10-01 | 0 | 0 | 18 | 1 | 3 | 2267 |
+| last180d | 2026-07-03 | 0 | 1 | 34 | 2 | 15 | 3517 |
+| 360d | 2026-01-04 | 0 | 12 | 52 | 11 | 36 | 3554 |
+| last720d | 2025-01-09 | 14 | 83 | 52 | 432 | 113 | 3961 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for PDFMathTranslate lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:36:39Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:04:39Z._
